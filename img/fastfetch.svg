@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="828" height="532" viewBox="0 0 828 532" role="img" aria-label="kinzx@cachyos fastfetch terminal">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f141b"/>
+      <stop offset="55%" stop-color="#111820"/>
+      <stop offset="100%" stop-color="#0e171d"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="100%" stop-color="#132229"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#2ed8a7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.7"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#2ed8a7" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#0f141b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="winClip">
+      <rect x="1" y="1" width="826" height="530" rx="12"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13.0px;
+      }
+      .title {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12.5px;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor {
+        animation: blink 1.1s steps(1, end) infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Window -->
+  <g clip-path="url(#winClip)">
+    <rect x="1" y="1" width="826" height="530" rx="12" fill="url(#bgGrad)"/>
+
+    <!-- Subtle ambient glow behind CachyOS logo -->
+    <ellipse cx="235" cy="285" rx="220" ry="190" fill="url(#glowGrad)"/>
+
+    <!-- Titlebar -->
+    <rect x="1" y="1" width="826" height="38" fill="url(#topBar)"/>
+    <line x1="1" y1="39" x2="827" y2="39" stroke="#1f2c3a" stroke-width="1"/>
+
+    <!-- Window control dots -->
+    <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+    <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+    <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+
+    <!-- Titlebar text -->
+    <text x="414.0" y="24.5" text-anchor="middle" class="title" fill="#94a3b8">kinzx@cachyos: ~ — fish</text>
+
+    <!-- Subtle right badge -->
+    <text x="806" y="24" text-anchor="end" class="title" fill="#2ed8a7" opacity="0.85">fastfetch</text>
+
+    <!-- Top command prompt -->
+    <g class="mono">
+      <text x="28" y="66" xml:space="preserve"><tspan fill="#2ed8a7" font-weight="700">❯</tspan> <tspan fill="#e2e8f0">fastfetch</tspan></text>
+    </g>
+
+    <!-- Official CachyOS ASCII Logo -->
+    <g class="mono">
+  <text x="28" y="106.0" xml:space="preserve"><tspan fill="#2ed8a7">           </tspan><tspan fill="#4b5563">.</tspan><tspan fill="#2ed8a7">-------------------------:</tspan></text>
+  <text x="28" y="123.5" xml:space="preserve"><tspan fill="#2ed8a7">          .</tspan><tspan fill="#22d3ee">+=</tspan><tspan fill="#2ed8a7">========================.</tspan></text>
+  <text x="28" y="141.0" xml:space="preserve"><tspan fill="#2ed8a7">         :</tspan><tspan fill="#22d3ee">++</tspan><tspan fill="#2ed8a7">===</tspan><tspan fill="#22d3ee">++===</tspan><tspan fill="#2ed8a7">===============-       :</tspan><tspan fill="#22d3ee">++</tspan><tspan fill="#2ed8a7">-</tspan></text>
+  <text x="28" y="158.5" xml:space="preserve"><tspan fill="#2ed8a7">        :</tspan><tspan fill="#22d3ee">*++</tspan><tspan fill="#2ed8a7">====</tspan><tspan fill="#22d3ee">+++++==</tspan><tspan fill="#2ed8a7">===========-        .==:</tspan></text>
+  <text x="28" y="176.0" xml:space="preserve"><tspan fill="#2ed8a7">       -</tspan><tspan fill="#22d3ee">*+++</tspan><tspan fill="#2ed8a7">=====</tspan><tspan fill="#22d3ee">+***++=</tspan><tspan fill="#2ed8a7">=========:</tspan></text>
+  <text x="28" y="193.5" xml:space="preserve"><tspan fill="#2ed8a7">      =</tspan><tspan fill="#22d3ee">*++++=</tspan><tspan fill="#2ed8a7">=======------------:</tspan></text>
+  <text x="28" y="211.0" xml:space="preserve"><tspan fill="#2ed8a7">     =</tspan><tspan fill="#22d3ee">*+++++=</tspan><tspan fill="#2ed8a7">====-                     </tspan><tspan fill="#4b5563">...</tspan></text>
+  <text x="28" y="228.5" xml:space="preserve"><tspan fill="#2ed8a7">   .</tspan><tspan fill="#22d3ee">+*+++++</tspan><tspan fill="#2ed8a7">=-===:                    .</tspan><tspan fill="#22d3ee">=+++=</tspan><tspan fill="#2ed8a7">:</tspan></text>
+  <text x="28" y="246.0" xml:space="preserve"><tspan fill="#2ed8a7">  :</tspan><tspan fill="#22d3ee">++++</tspan><tspan fill="#2ed8a7">=====-==:                     -***</tspan><tspan fill="#22d3ee">**</tspan><tspan fill="#2ed8a7">+</tspan></text>
+  <text x="28" y="263.5" xml:space="preserve"><tspan fill="#2ed8a7"> :</tspan><tspan fill="#22d3ee">++=</tspan><tspan fill="#2ed8a7">=======-=.                      .=+**+</tspan><tspan fill="#4b5563">.</tspan></text>
+  <text x="28" y="281.0" xml:space="preserve"><tspan fill="#2ed8a7">.</tspan><tspan fill="#22d3ee">+</tspan><tspan fill="#2ed8a7">==========-.                          </tspan><tspan fill="#4b5563">.</tspan></text>
+  <text x="28" y="298.5" xml:space="preserve"><tspan fill="#2ed8a7"> :</tspan><tspan fill="#22d3ee">+++++++</tspan><tspan fill="#2ed8a7">====-                                </tspan><tspan fill="#4b5563">.</tspan><tspan fill="#2ed8a7">--==-</tspan><tspan fill="#4b5563">.</tspan></text>
+  <text x="28" y="316.0" xml:space="preserve"><tspan fill="#2ed8a7">  :</tspan><tspan fill="#22d3ee">++</tspan><tspan fill="#2ed8a7">==========.                             </tspan><tspan fill="#4b5563">:</tspan><tspan fill="#22d3ee">+++++++</tspan><tspan fill="#4b5563">:</tspan></text>
+  <text x="28" y="333.5" xml:space="preserve"><tspan fill="#2ed8a7">   </tspan><tspan fill="#2ed8a7">.-===========.                            =*****+*+</tspan></text>
+  <text x="28" y="351.0" xml:space="preserve"><tspan fill="#2ed8a7">    </tspan><tspan fill="#2ed8a7">.-===========:                           .+*****+:</tspan></text>
+  <text x="28" y="368.5" xml:space="preserve"><tspan fill="#2ed8a7">      </tspan><tspan fill="#2ed8a7">-=======</tspan><tspan fill="#22d3ee">++++</tspan><tspan fill="#2ed8a7">:::::::::::::::::::::::::-:  </tspan><tspan fill="#4b5563">.</tspan><tspan fill="#2ed8a7">---:</tspan></text>
+  <text x="28" y="386.0" xml:space="preserve"><tspan fill="#2ed8a7">       :======</tspan><tspan fill="#22d3ee">++++</tspan><tspan fill="#2ed8a7">====</tspan><tspan fill="#22d3ee">+++******************=.</tspan></text>
+  <text x="28" y="403.5" xml:space="preserve"><tspan fill="#2ed8a7">        </tspan><tspan fill="#2ed8a7">:=====</tspan><tspan fill="#22d3ee">+++</tspan><tspan fill="#2ed8a7">==========</tspan><tspan fill="#22d3ee">++++++++++++++*-</tspan></text>
+  <text x="28" y="421.0" xml:space="preserve"><tspan fill="#2ed8a7">         </tspan><tspan fill="#2ed8a7">.====</tspan><tspan fill="#22d3ee">++</tspan><tspan fill="#2ed8a7">==============</tspan><tspan fill="#22d3ee">++++++++++*-</tspan></text>
+  <text x="28" y="438.5" xml:space="preserve"><tspan fill="#2ed8a7">          </tspan><tspan fill="#2ed8a7">.===</tspan><tspan fill="#22d3ee">+</tspan><tspan fill="#2ed8a7">==================</tspan><tspan fill="#22d3ee">+++++++:</tspan></text>
+  <text x="28" y="456.0" xml:space="preserve"><tspan fill="#2ed8a7">           </tspan><tspan fill="#2ed8a7">.-=======================</tspan><tspan fill="#22d3ee">+++:</tspan></text>
+  <text x="28" y="473.5" xml:space="preserve"><tspan fill="#2ed8a7">             </tspan><tspan fill="#4b5563">..........................</tspan></text>
+    </g>
+
+    <!-- Subtle vertical divider -->
+    <line x1="462" y1="92" x2="462" y2="476" stroke="#1e2d3b" stroke-width="1" stroke-dasharray="3,4"/>
+
+    <!-- Fastfetch Info Panel -->
+    <g class="mono">
+  <text x="486" y="106.0" font-weight="700"><tspan fill="#2ed8a7">kinzx</tspan><tspan fill="#94a3b8">@</tspan><tspan fill="#2ed8a7">cachyos</tspan></text>
+  <text x="486" y="123.5" fill="#475569">─────────────</text>
+  <text x="486" y="141.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Name</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">Kinar Aurasae</tspan></text>
+  <text x="486" y="158.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">OS</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">CachyOS x86_64</tspan></text>
+  <text x="486" y="176.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Host</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">GitHub Profile</tspan></text>
+  <text x="486" y="193.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Shell</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">fish</tspan></text>
+  <text x="486" y="211.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Role</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">Web Developer &amp; Designer</tspan></text>
+  <text x="486" y="228.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Focus</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">AI Development &amp; Web UI</tspan></text>
+  <text x="486" y="246.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Languages</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">JS · TS · PHP · HTML · CSS</tspan></text>
+  <text x="486" y="263.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Frameworks</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">Laravel · Bootstrap</tspan></text>
+  <text x="486" y="281.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Database</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">MySQL</tspan></text>
+  <text x="486" y="298.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Design</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">Figma</tspan></text>
+  <text x="486" y="316.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Repos</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">28 (public)</tspan></text>
+  <text x="486" y="333.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Followers</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">16</tspan></text>
+  <text x="486" y="351.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Stars</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">6</tspan></text>
+  <text x="486" y="368.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Uptime</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">5 years, 4 months</tspan></text>
+  <text x="486" y="386.0" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">Instagram</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">@ka.sae_</tspan></text>
+  <text x="486" y="403.5" xml:space="preserve"><tspan fill="#22d3ee" font-weight="600">LinkedIn</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e2e8f0">in/kinar-aurasae</tspan></text>
+  <rect x="486" y="428.5" width="26" height="15" rx="2" fill="#1f2937"/>
+  <rect x="512" y="428.5" width="26" height="15" rx="0" fill="#ef4444"/>
+  <rect x="538" y="428.5" width="26" height="15" rx="0" fill="#2ed8a7"/>
+  <rect x="564" y="428.5" width="26" height="15" rx="0" fill="#f59e0b"/>
+  <rect x="590" y="428.5" width="26" height="15" rx="0" fill="#3b82f6"/>
+  <rect x="616" y="428.5" width="26" height="15" rx="0" fill="#a855f7"/>
+  <rect x="642" y="428.5" width="26" height="15" rx="0" fill="#22d3ee"/>
+  <rect x="668" y="428.5" width="26" height="15" rx="2" fill="#d1d5db"/>
+  <rect x="486" y="446.5" width="26" height="15" rx="2" fill="#4b5563"/>
+  <rect x="512" y="446.5" width="26" height="15" rx="0" fill="#f87171"/>
+  <rect x="538" y="446.5" width="26" height="15" rx="0" fill="#6ee7b7"/>
+  <rect x="564" y="446.5" width="26" height="15" rx="0" fill="#fcd34d"/>
+  <rect x="590" y="446.5" width="26" height="15" rx="0" fill="#60a5fa"/>
+  <rect x="616" y="446.5" width="26" height="15" rx="0" fill="#c084fc"/>
+  <rect x="642" y="446.5" width="26" height="15" rx="0" fill="#67e8f9"/>
+  <rect x="668" y="446.5" width="26" height="15" rx="2" fill="#f9fafb"/>
+    </g>
+
+    <!-- Bottom prompt with blinking cursor -->
+    <g class="mono">
+      <text x="28" y="506" xml:space="preserve"><tspan fill="#2ed8a7" font-weight="700">❯</tspan> </text>
+      <rect x="44" y="494" width="8" height="15" rx="1" fill="#22d3ee" class="cursor"/>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="826" height="530" rx="12" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
