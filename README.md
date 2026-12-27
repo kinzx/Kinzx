@@ -1,18 +1,9 @@
-
-
 <p align="center">
-  <img src="img/gif.gif" alt="ayaka" >
+  <img src="img/fastfetch.svg" width="100%" alt="kinzx@cachyos — fastfetch terminal" />
 </p>
 
 <br/>
 
-<h1 align="center">Hai, Saya Kinar Aurasae! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3772FF&center=true&vCenter=true&width=435&lines=Selamat+datang+di+profil+saya!;Selalu+Belajar+Hal+Baru" alt="Typing SVG" />
-  </a>
-</p>
 <p align="center">
   <em>Pengunjung profil saya hari ini</em>
 </p>
