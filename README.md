@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0d1117,45:0e7490,100:10b981&text=KINAR%20AURASAE&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%C2%B7%20UI%20Designer%20%C2%B7%20AI%20%26%20IoT%20Enthusiast&descSize=16&descAlignY=58&descColor=e2e8f0&animation=fadeIn" alt="Kinar Aurasae Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0d1117,45:0e7490,100:10b981&text=KINAR%20AURASAE&fontColor=ffffff&fontSize=44&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%C2%B7%20UI%20Designer%20%C2%B7%20AI%20%26amp%3B%20IoT%20Enthusiast&descSize=16&descAlignY=58&animation=fadeIn" alt="Kinar Aurasae Header" />
 </p>
 
 <p align="center">
@@ -79,16 +79,17 @@ Halo! Saya **Kinar Aurasae** (`kinzx`) — **Full-Stack Web Developer & UI Desig
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
       <br />
+      <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <br />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       <img src="https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
-      <br />
       <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black" alt="Alpine.js" />
       <img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
+      <br />
       <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" />
       <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
       <img src="https://img.shields.io/badge/WebGL%2FOGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL/OGL" />
@@ -166,14 +167,14 @@ Halo! Saya **Kinar Aurasae** (`kinzx`) — **Full-Stack Web Developer & UI Desig
 
 | Project | Stack | Highlight | Repo |
 | :--- | :--- | :--- | :---: |
-| **cafe-allinone** | `NestJS` · `Next.js` · `PostgreSQL 15` · `Redis 7` · `Kotlin` | Sistem operasional kafe terintegrasi: POS, QR Order, inventori, shift, dan laporan real-time. | [Explore →](https://github.com/kinzx/cafe-allinone) |
-| **tools-all-in-one** | `Next.js` · `TypeScript` · `GSAP` · `ONNX` | Utilitas web 100% lokal di browser: QR Code Generator & AI Background Remover. | [Explore →](https://github.com/kinzx/tools-all-in-one) |
-| **kinaraurasae.porto** | `TypeScript` · `OGL` · `GSAP` · `Framer Motion` | Portfolio personal ([Live](https://kinaraurasae-porto.vercel.app)) dengan tipografi editorial, WebGL, dan Docker. | [Explore →](https://github.com/kinzx/kinaraurasae.porto) |
-| **sarpras_amc** | `CodeIgniter 4` · `MySQL` · `Capacitor` · `Docker` | SIM-SARPRAS RS AMC: manajemen sarana & prasarana rumah sakit lengkap dengan QR/Barcode. | [Explore →](https://github.com/kinzx/sarpras_amc) |
-| **RAB-AMC** | `CodeIgniter 4` · `Shield` · `Bootstrap 5` | Sistem Rencana Anggaran Biaya RS AMC Muhammadiyah dengan export PDF & Excel. | [Explore →](https://github.com/kinzx/RAB-AMC) |
-| **Antiran-Rumah-Sakit-AMC** | `PHP` · `JavaScript` · `Docker` | Monitor antrian poliklinik rawat jalan real-time RS AMC Muhammadiyah. | [Explore →](https://github.com/kinzx/Antiran-Rumah-Sakit-AMC) |
-| **ecommerce_Furnitzr.** | `Laravel 12` · `Filament 4` · `Tailwind` · `Midtrans` | E-commerce furnitur modern dengan panel admin Filament & pembayaran Midtrans. | [Explore →](https://github.com/kinzx/ecommerce_Furnitzr.) |
-| **Iot-responsi** | `ESP32` · `DHT22` · `PIR` · `WiFi` | Sistem monitoring suhu & deteksi gerakan berbasis mikrokontroler ESP32. | [Explore →](https://github.com/kinzx/Iot-responsi) |
+| **cafe-allinone** | `NestJS` · `Next.js` · `PostgreSQL 15` · `Redis 7` · `Kotlin` | Sistem operasional kafe terintegrasi: POS, QR Order, inventori, shift, dan laporan real-time. | [Explore&nbsp;→](https://github.com/kinzx/cafe-allinone) |
+| **tools-all-in-one** | `Next.js` · `TypeScript` · `GSAP` · `ONNX` | Utilitas web 100% lokal di browser: QR Code Generator & AI Background Remover. | [Explore&nbsp;→](https://github.com/kinzx/tools-all-in-one) |
+| **kinaraurasae.porto** | `TypeScript` · `OGL` · `GSAP` · `Framer Motion` | Portfolio personal ([Live](https://kinaraurasae-porto.vercel.app)) dengan tipografi editorial, WebGL, dan Docker. | [Explore&nbsp;→](https://github.com/kinzx/kinaraurasae.porto) |
+| **sarpras_amc** | `CodeIgniter 4` · `MySQL` · `Capacitor` · `Docker` | SIM-SARPRAS RS AMC: manajemen sarana & prasarana rumah sakit lengkap dengan QR/Barcode. | [Explore&nbsp;→](https://github.com/kinzx/sarpras_amc) |
+| **RAB-AMC** | `CodeIgniter 4` · `Shield` · `Bootstrap 5` | Sistem Rencana Anggaran Biaya RS AMC Muhammadiyah dengan export PDF & Excel. | [Explore&nbsp;→](https://github.com/kinzx/RAB-AMC) |
+| **Antiran-Rumah-Sakit-AMC** | `PHP` · `JavaScript` · `Docker` | Monitor antrian poliklinik rawat jalan real-time RS AMC Muhammadiyah. | [Explore&nbsp;→](https://github.com/kinzx/Antiran-Rumah-Sakit-AMC) |
+| **ecommerce_Furnitzr.** | `Laravel 12` · `Filament 4` · `Tailwind` · `Midtrans` | E-commerce furnitur modern dengan panel admin Filament & pembayaran Midtrans. | [Explore&nbsp;→](https://github.com/kinzx/ecommerce_Furnitzr.) |
+| **Iot-responsi** | `ESP32` · `DHT22` · `PIR` · `WiFi` | Sistem monitoring suhu & deteksi gerakan berbasis mikrokontroler ESP32. | [Explore&nbsp;→](https://github.com/kinzx/Iot-responsi) |
 
 > **Bonus repos publik:** [ecommerce](https://github.com/kinzx/ecommerce) (Laravel 12 + n8n) · [rekam_medis](https://github.com/kinzx/rekam_medis) (Laravel 12 + Breeze) · [kalkulator-ai-flask](https://github.com/kinzx/kalkulator-ai-flask) (Flask + IBM Granite · [Live](https://kalkulator-ai-flask-fbe1.vercel.app)) · [cfw-web](https://github.com/kinzx/cfw-web) (Laravel 12 + Livewire)
 
